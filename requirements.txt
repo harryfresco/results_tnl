@@ -1,0 +1,9 @@
+To run locally:
+brew install python
+python3 -m pip install xmltodict requests
+
+To package to an .app:
+python3 -m pip install pyinstaller
+pyinstaller --onefile --windowed results_script.py
+
+After building, app will be in dist/EuroMillionsConverter.app
